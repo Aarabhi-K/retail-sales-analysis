@@ -7,6 +7,10 @@ This project analyzes online retail transactions to evaluate sales performance, 
 
 The objective is to transform raw transactional data into actionable business insights using SQL and Tableau.
 
+## Interactive Tableau Dashboard
+
+[View Retail Sales Dashboard](https://public.tableau.com:9443/views/RetailSalesAnalysis_17961937368940/Dashboard1?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
+
 ## Tools & Technologies
 
 - MySQL Workbench
