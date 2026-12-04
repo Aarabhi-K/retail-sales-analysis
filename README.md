@@ -9,7 +9,7 @@ The objective is to transform raw transactional data into actionable business in
 
 ## Interactive Tableau Dashboard
 
-[View Retail Sales Dashboard](https://public.tableau.com:9443/views/RetailSalesAnalysis_17961937368940/Dashboard1?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
+[View Retail Sales Dashboard](https://public.tableau.com/app/profile/arabhi.kothamangalath.mana/viz/RetailSalesAnalysis_17961937368940/Dashboard1)
 
 ## Tools & Technologies
 
